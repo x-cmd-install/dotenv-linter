@@ -30,7 +30,7 @@ Overall score: **4.1 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 5/13 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 5/15 approved changesets -- score normalized to 3
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.0.0` (2025-10-18)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-12-02
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 2,119 · **Forks**: 168 · **Open issues**: 224 · **Contributors**: 101
+- **Stars**: 2,120 · **Forks**: 168 · **Open issues**: 224 · **Contributors**: 101
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 507 · **Open PRs**: 5 · **Closed issues**: 213 · **Open issues**: 11 · **Commits**: 526
+- **Releases**: 15 · **Merged PRs**: 509 · **Open PRs**: 4 · **Closed issues**: 213 · **Open issues**: 11 · **Commits**: 528
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 27 | 2 | 0 | 1 | 36 |
-| last60d | 2026-10-02 | 0 | 27 | 2 | 0 | 1 | 36 |
-| 90d | 2026-09-02 | 0 | 29 | 2 | 0 | 2 | 36 |
-| last180d | 2026-06-04 | 0 | 31 | 3 | 0 | 2 | 36 |
-| 360d | 2025-12-06 | 0 | 36 | 4 | 0 | 3 | 37 |
-| last720d | 2024-12-11 | 1 | 77 | 4 | 6 | 4 | 77 |
+| 30d | 2026-11-02 | 0 | 29 | 1 | 0 | 1 | 38 |
+| last60d | 2026-10-03 | 0 | 29 | 1 | 0 | 1 | 38 |
+| 90d | 2026-09-03 | 0 | 30 | 1 | 0 | 2 | 38 |
+| last180d | 2026-06-05 | 0 | 33 | 2 | 0 | 2 | 38 |
+| 360d | 2025-12-07 | 0 | 38 | 3 | 0 | 3 | 39 |
+| last720d | 2024-12-12 | 1 | 79 | 3 | 6 | 4 | 79 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for dotenv-linter lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:49:48Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:12:10Z._

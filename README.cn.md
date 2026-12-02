@@ -30,7 +30,7 @@ x install dotenv-linter
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 5/13 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 5/15 approved changesets -- score normalized to 3
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,27 +43,27 @@ x install dotenv-linter
 ## 发布
 
 - **最新版本**: `v4.0.0` (2025-10-18)
-- **最近提交**: 2026-11-24
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 2,119 · **Fork**: 168 · **开放 issue**: 224 · **贡献者**: 101
+- **Star**: 2,120 · **Fork**: 168 · **开放 issue**: 224 · **贡献者**: 101
 
 ## 累计统计
 
-- **发布数**: 15 · **已合并 PR**: 507 · **开放 PR**: 5 · **已关闭 issue**: 213 · **开放 issue**: 11 · **提交数**: 526
+- **发布数**: 15 · **已合并 PR**: 509 · **开放 PR**: 4 · **已关闭 issue**: 213 · **开放 issue**: 11 · **提交数**: 528
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 27 | 2 | 0 | 1 | 36 |
-| last60d | 2026-10-02 | 0 | 27 | 2 | 0 | 1 | 36 |
-| 90d | 2026-09-02 | 0 | 29 | 2 | 0 | 2 | 36 |
-| last180d | 2026-06-04 | 0 | 31 | 3 | 0 | 2 | 36 |
-| 360d | 2025-12-06 | 0 | 36 | 4 | 0 | 3 | 37 |
-| last720d | 2024-12-11 | 1 | 77 | 4 | 6 | 4 | 77 |
+| 30d | 2026-11-02 | 0 | 29 | 1 | 0 | 1 | 38 |
+| last60d | 2026-10-03 | 0 | 29 | 1 | 0 | 1 | 38 |
+| 90d | 2026-09-03 | 0 | 30 | 1 | 0 | 2 | 38 |
+| last180d | 2026-06-05 | 0 | 33 | 2 | 0 | 2 | 38 |
+| 360d | 2025-12-07 | 0 | 38 | 3 | 0 | 3 | 39 |
+| last720d | 2024-12-12 | 1 | 79 | 3 | 6 | 4 | 79 |
 
 ## Release 资产
 
@@ -87,4 +87,4 @@ dotenv-linter 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T18:49:48Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:12:11Z._
