@@ -14,13 +14,13 @@ x install dotenv-linter
 
 ## Code insight
 
-Total: **9,090** lines of code across **119** files in the top 5 languages.
+Total: **9,662** lines of code across **121** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 8,644 | 210 | 1,443 | 106 |
-| Toml | 211 | 18 | 27 | 9 |
-| Sh | 176 | 14 | 48 | 2 |
+| Rust | 9,146 | 212 | 1,568 | 108 |
+| Sh | 235 | 21 | 64 | 2 |
+| Toml | 222 | 18 | 33 | 9 |
 | Json | 23 | 0 | 0 | 1 |
 | Dockerfile | 21 | 1 | 6 | 1 |
 
@@ -30,7 +30,7 @@ Overall score: **4.1 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 5/15 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 5/14 approved changesets -- score normalized to 3
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.0.0` (2025-10-18)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-08
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 2,121 · **Forks**: 169 · **Open issues**: 224 · **Contributors**: 101
+- **Stars**: 2,121 · **Forks**: 169 · **Open issues**: 224 · **Contributors**: 102
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 509 · **Open PRs**: 5 · **Closed issues**: 213 · **Open issues**: 11 · **Commits**: 528
+- **Releases**: 15 · **Merged PRs**: 522 · **Open PRs**: 0 · **Closed issues**: 218 · **Open issues**: 6 · **Commits**: 541
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 29 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-07 | 0 | 29 | 2 | 0 | 1 | 0 |
-| 90d | 2026-09-07 | 0 | 30 | 2 | 0 | 2 | 0 |
-| last180d | 2026-06-09 | 0 | 33 | 3 | 0 | 2 | 0 |
-| 360d | 2025-12-11 | 0 | 38 | 4 | 0 | 3 | 0 |
-| last720d | 2024-12-16 | 1 | 79 | 4 | 6 | 4 | 79 |
+| 30d | 2026-11-08 | 0 | 42 | 0 | 1 | 0 | 51 |
+| last60d | 2026-10-09 | 0 | 42 | 0 | 1 | 0 | 51 |
+| 90d | 2026-09-09 | 0 | 43 | 0 | 1 | 1 | 51 |
+| last180d | 2026-06-11 | 0 | 46 | 0 | 1 | 1 | 51 |
+| 360d | 2025-12-13 | 0 | 51 | 0 | 2 | 1 | 52 |
+| last720d | 2024-12-18 | 1 | 92 | 0 | 9 | 1 | 92 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for dotenv-linter lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:16:57Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:12:09Z._
