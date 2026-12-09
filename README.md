@@ -14,13 +14,13 @@ x install dotenv-linter
 
 ## Code insight
 
-Total: **9,662** lines of code across **121** files in the top 5 languages.
+Total: **10,102** lines of code across **125** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 9,146 | 212 | 1,568 | 108 |
+| Rust | 9,581 | 212 | 1,648 | 111 |
 | Sh | 235 | 21 | 64 | 2 |
-| Toml | 222 | 18 | 33 | 9 |
+| Toml | 227 | 26 | 35 | 10 |
 | Json | 23 | 0 | 0 | 1 |
 | Dockerfile | 21 | 1 | 6 | 1 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.0.0` (2025-10-18)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 2,121 · **Forks**: 169 · **Open issues**: 224 · **Contributors**: 102
+- **Stars**: 2,122 · **Forks**: 169 · **Open issues**: 224 · **Contributors**: 102
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 522 · **Open PRs**: 0 · **Closed issues**: 218 · **Open issues**: 6 · **Commits**: 541
+- **Releases**: 15 · **Merged PRs**: 524 · **Open PRs**: 1 · **Closed issues**: 222 · **Open issues**: 2 · **Commits**: 543
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 42 | 0 | 1 | 0 | 51 |
-| last60d | 2026-10-09 | 0 | 42 | 0 | 1 | 0 | 51 |
-| 90d | 2026-09-09 | 0 | 43 | 0 | 1 | 1 | 51 |
-| last180d | 2026-06-11 | 0 | 46 | 0 | 1 | 1 | 51 |
-| 360d | 2025-12-13 | 0 | 51 | 0 | 2 | 1 | 52 |
-| last720d | 2024-12-18 | 1 | 92 | 0 | 9 | 1 | 92 |
+| 30d | 2026-11-09 | 0 | 44 | 1 | 1 | 0 | 53 |
+| last60d | 2026-10-10 | 0 | 44 | 1 | 1 | 0 | 53 |
+| 90d | 2026-09-10 | 0 | 44 | 1 | 2 | 0 | 53 |
+| last180d | 2026-06-12 | 0 | 47 | 1 | 2 | 0 | 53 |
+| 360d | 2025-12-14 | 0 | 53 | 1 | 3 | 0 | 54 |
+| last720d | 2024-12-19 | 1 | 94 | 1 | 10 | 0 | 94 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for dotenv-linter lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:12:09Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:51:49Z._
