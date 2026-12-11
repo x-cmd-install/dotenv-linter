@@ -199,6 +199,17 @@
     - humancalico@disroot.org
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: dotenv-linter
+  visiblename: dotenv-linter
+  version: 4.0.0
+  origversion: null
+  status: newest
+  summary: Lightning-fast linter for .env files. Written in Rust
+  maintainers:
+    - humancalico@disroot.org
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: dotenv-linter
   visiblename: dotenv-linter
