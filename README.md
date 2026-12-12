@@ -14,11 +14,11 @@ x install dotenv-linter
 
 ## Code insight
 
-Total: **10,784** lines of code across **125** files in the top 5 languages.
+Total: **10,882** lines of code across **127** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 10,236 | 218 | 1,758 | 111 |
+| Rust | 10,334 | 219 | 1,789 | 113 |
 | Sh | 258 | 25 | 69 | 2 |
 | Toml | 231 | 48 | 37 | 10 |
 | Json | 23 | 0 | 0 | 1 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.0.0` (2025-10-18)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 8
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 526 · **Open PRs**: 1 · **Closed issues**: 223 · **Open issues**: 2 · **Commits**: 545
+- **Releases**: 15 · **Merged PRs**: 527 · **Open PRs**: 0 · **Closed issues**: 223 · **Open issues**: 2 · **Commits**: 546
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 46 | 1 | 1 | 1 | 55 |
-| last60d | 2026-10-12 | 0 | 46 | 1 | 1 | 1 | 55 |
-| 90d | 2026-09-12 | 0 | 46 | 1 | 2 | 1 | 55 |
-| last180d | 2026-06-14 | 0 | 49 | 1 | 2 | 1 | 55 |
-| 360d | 2025-12-16 | 0 | 55 | 1 | 3 | 1 | 56 |
-| last720d | 2024-12-21 | 1 | 96 | 1 | 10 | 1 | 96 |
+| 30d | 2026-11-12 | 0 | 47 | 0 | 1 | 1 | 56 |
+| last60d | 2026-10-13 | 0 | 47 | 0 | 1 | 1 | 56 |
+| 90d | 2026-09-13 | 0 | 47 | 0 | 2 | 1 | 56 |
+| last180d | 2026-06-15 | 0 | 50 | 0 | 2 | 1 | 56 |
+| 360d | 2025-12-17 | 0 | 56 | 0 | 3 | 1 | 57 |
+| last720d | 2024-12-22 | 1 | 97 | 0 | 10 | 1 | 97 |
 
 ## Release assets
 
@@ -78,18 +78,6 @@ Lowest-scoring checks:
 | [dotenv-linter-win-aarch64.zip](https://github.com/dotenv-linter/dotenv-linter/releases/download/v4.0.0/dotenv-linter-win-aarch64.zip) | 661.4 KiB | `other` |
 | [dotenv-linter-win-x64.zip](https://github.com/dotenv-linter/dotenv-linter/releases/download/v4.0.0/dotenv-linter-win-x64.zip) | 1.3 MiB | `other` |
 
-## Distribution status
-
-Reported by **22** distros on [repology.org](https://repology.org/project/dotenv-linter). **15** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.0.0` | ✅ latest |
-| Debian 14 | `4.0.0` | ✅ latest |
-| Homebrew | `4.0.0` | ✅ latest |
-| Nix unstable | `4.0.0` | ✅ latest |
-| Alpine edge | `4.0.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for dotenv-linter lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dotenv-linter` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -99,4 +87,4 @@ Install metadata for dotenv-linter lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:58:27Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:26:00Z._
