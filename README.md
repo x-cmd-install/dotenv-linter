@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.0.0` (2025-10-18)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-14
 - **Assets in release**: 8
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 527 · **Open PRs**: 0 · **Closed issues**: 223 · **Open issues**: 2 · **Commits**: 546
+- **Releases**: 15 · **Merged PRs**: 529 · **Open PRs**: 3 · **Closed issues**: 223 · **Open issues**: 2 · **Commits**: 548
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 47 | 0 | 1 | 1 | 32 |
-| last60d | 2026-10-14 | 0 | 47 | 0 | 1 | 1 | 56 |
-| 90d | 2026-09-14 | 0 | 47 | 0 | 2 | 1 | 56 |
-| last180d | 2026-06-16 | 0 | 50 | 0 | 2 | 1 | 56 |
-| 360d | 2025-12-18 | 0 | 56 | 0 | 3 | 1 | 57 |
-| last720d | 2024-12-23 | 1 | 97 | 0 | 10 | 1 | 97 |
+| 30d | 2026-11-14 | 0 | 49 | 3 | 1 | 1 | 34 |
+| last60d | 2026-10-15 | 0 | 49 | 3 | 1 | 1 | 58 |
+| 90d | 2026-09-15 | 0 | 49 | 3 | 2 | 1 | 58 |
+| last180d | 2026-06-17 | 0 | 52 | 3 | 2 | 1 | 58 |
+| 360d | 2025-12-19 | 0 | 58 | 3 | 3 | 1 | 59 |
+| last720d | 2024-12-24 | 1 | 99 | 3 | 10 | 1 | 99 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for dotenv-linter lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:44:22Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:19:02Z._
