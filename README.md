@@ -14,13 +14,13 @@ x install dotenv-linter
 
 ## Code insight
 
-Total: **10,882** lines of code across **127** files in the top 5 languages.
+Total: **10,995** lines of code across **127** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 10,334 | 219 | 1,789 | 113 |
+| Rust | 10,445 | 219 | 1,817 | 113 |
 | Sh | 258 | 25 | 69 | 2 |
-| Toml | 231 | 48 | 37 | 10 |
+| Toml | 233 | 53 | 38 | 10 |
 | Json | 23 | 0 | 0 | 1 |
 | Dockerfile | 21 | 1 | 6 | 1 |
 
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 529 · **Open PRs**: 3 · **Closed issues**: 223 · **Open issues**: 2 · **Commits**: 548
+- **Releases**: 15 · **Merged PRs**: 533 · **Open PRs**: 1 · **Closed issues**: 223 · **Open issues**: 2 · **Commits**: 552
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 49 | 3 | 1 | 1 | 34 |
-| last60d | 2026-10-15 | 0 | 49 | 3 | 1 | 1 | 58 |
-| 90d | 2026-09-15 | 0 | 49 | 3 | 2 | 1 | 58 |
-| last180d | 2026-06-17 | 0 | 52 | 3 | 2 | 1 | 58 |
-| 360d | 2025-12-19 | 0 | 58 | 3 | 3 | 1 | 59 |
-| last720d | 2024-12-24 | 1 | 99 | 3 | 10 | 1 | 99 |
+| 30d | 2026-11-15 | 0 | 53 | 1 | 1 | 1 | 38 |
+| last60d | 2026-10-16 | 0 | 53 | 1 | 1 | 1 | 62 |
+| 90d | 2026-09-16 | 0 | 53 | 1 | 2 | 1 | 62 |
+| last180d | 2026-06-18 | 0 | 56 | 1 | 2 | 1 | 62 |
+| 360d | 2025-12-20 | 0 | 62 | 1 | 3 | 1 | 63 |
+| last720d | 2024-12-25 | 1 | 103 | 1 | 10 | 1 | 103 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for dotenv-linter lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:19:02Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:34:41Z._
